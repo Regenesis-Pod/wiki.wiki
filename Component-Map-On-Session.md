@@ -8,7 +8,7 @@ Every time a user starts a session, the underlying system does some steps before
 * **Step 2:** The application sends a session command to all modules and those modules will start itself
 * **Step 3:** The application sends a request for status to all module that verifies and ensure all of them are started
 * **Step 4:** The application will subscribe on all related topics ***/status**, if all statuses are 1 (OPENED) then go to the next step. After this step, the session is actually started
-* **Step 5:** This step is in session, the application will publish the session time left to all modules
+* **Step 5:** This step is in session, the application will publish the session time left to all modules every 1 second
 * **Step 6:** The session time out, send a session command to all modules to stop them
 
 #### Diagram

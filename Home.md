@@ -3,10 +3,8 @@ The contents of this wiki document are intended to provide all the information t
 
 #### Documents
 
-Topic | References
--- | --
-Project Overview | Updating
-Component Map On Session | Updating
+* [Project Overview](https://github.com/Regenesis-Pod/wiki/wiki/Overview)
+* [Component Map On Session](https://github.com/Regenesis-Pod/wiki/wiki/Component-Map-On-Session)
 
 #### Building
 

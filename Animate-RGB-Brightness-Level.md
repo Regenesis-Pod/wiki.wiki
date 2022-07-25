@@ -14,9 +14,10 @@ Lighting module is fully controled by Manual Controll Hardware but it just recei
 * In session, RGB Brightness will be reflected by animation per frame. Currently, the animation have 30fps. Each frame will map with RGB intensity level, App UI will publish topic "<prefix>/mod_lighting/rgb/animate" every frame to sync the brightness
 
 #### Diagram
-* PDF Version: https://drive.google.com/file/d/1tV1w-Gw9iub8Fhr2MtaU6MVLeZa5XHxC/view?usp=sharing
+* PDF Version: https://drive.google.com/file/d/1VTUj6NucSKvAkAKHkaRDOgs6mYbLYGvo/view?usp=sharing
 
-![Animate RGB Brightness Level drawio](https://user-images.githubusercontent.com/22916718/180697147-8c4e7bfd-30eb-46cb-ab63-614f1bed5484.png)
+![Animate RGB Brightness Level drawio](https://user-images.githubusercontent.com/22916718/180699202-205b5f25-280b-4dae-8324-e899310ced7f.png)
+
 
 
 

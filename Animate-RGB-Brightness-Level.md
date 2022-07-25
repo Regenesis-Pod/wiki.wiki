@@ -11,7 +11,7 @@ Lighting module is fully controled by Manual Controll Hardware but it just recei
 * **A3, B1, B2:** The App UI will subscribe these topics as well and publish it again to MQTT that lighting module subscribe it
 
 #### Animate RGB Brightness Level
-* In session, RGB Brightness will be reflected by animation per frame. Currently, the animation have 30 frames per second. Each frame will map with RGB intensity level, App UI will publish topic "<prefix>/mod_lighting/rgb/animate" every frame to sync the brightness
+* In session, RGB Brightness will be reflected by animation per frame. Currently, the animation have 30fps. Each frame will map with RGB intensity level, App UI will publish topic "<prefix>/mod_lighting/rgb/animate" every frame to sync the brightness
 
 #### Diagram
 * PDF Version: https://drive.google.com/file/d/1tV1w-Gw9iub8Fhr2MtaU6MVLeZa5XHxC/view?usp=sharing

@@ -1,5 +1,5 @@
 #### Description
-The content below shows the steps to integrate interaction with IoT modules into the application
+The content below shows the steps to integrate interaction with IoT modules into the application that how do we start a session
 
 
 Every time a user starts a session, the underlying system does some steps before the session actually starts.

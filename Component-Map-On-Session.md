@@ -12,8 +12,9 @@ Every time a user starts a session, the underlying system does some steps before
 * **Step 6:** The session time out, send a session command to all modules to stop them
 
 #### Diagram
-* PDF Version: https://drive.google.com/file/d/1L1KFpTRdFPVpeAXb197Qtk6d94xtPjkY/view?usp=sharing
+* PDF Version: https://drive.google.com/file/d/1xjaz64rTleJWOP0c2qT-qnw5M6_vErrz/view?usp=sharing
 
-![Component Map On Session drawio](https://user-images.githubusercontent.com/22916718/180657406-de3ca50a-1e95-45ea-ba5e-de95b4e90d71.png)
+![Component Map On Session drawio](https://user-images.githubusercontent.com/22916718/180683767-a97500d7-82c8-4512-8246-04d7c2ca67e1.png)
+
 
 
